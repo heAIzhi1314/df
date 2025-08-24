@@ -1,0 +1,25 @@
+# 音频处理和下载
+yt-dlp
+requests
+pydub
+
+# 语音识别
+SpeechRecognition
+openai-whisper
+torch
+torchaudio
+
+# 字幕处理
+srt
+
+# 用户界面
+streamlit
+click
+
+# 工具库
+numpy
+scipy
+ffmpeg-python
+
+# 中文处理
+zhconv
